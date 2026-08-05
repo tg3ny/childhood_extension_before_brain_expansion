@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "Juvenile help can drive childhood extension before brain expansion: an agent-based model of human life history"
+type: software
+version: 1.0.0
+date-released: 2026-07-27
+authors:
+  - family-names: Grossmann
+    given-names: Tobias
+abstract: >-
+  An age- and family-structured individual-based model for testing whether
+  juvenile help directed to an individual's own mother can favor delayed
+  maturity before brain expansion.
+license: MIT

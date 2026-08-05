@@ -1,0 +1,700 @@
+{
+ "learning_sequence_control": {
+  "rows": [
+   {
+    "survival": 0.92,
+    "ordered": 2.6,
+    "shuffled": 2.9
+   },
+   {
+    "survival": 0.94,
+    "ordered": 2.9,
+    "shuffled": 3.0
+   },
+   {
+    "survival": 0.96,
+    "ordered": 3.3,
+    "shuffled": 3.0
+   },
+   {
+    "survival": 0.98,
+    "ordered": 3.9,
+    "shuffled": 3.1
+   },
+   {
+    "survival": 0.99,
+    "ordered": 4.4,
+    "shuffled": 3.3
+   }
+  ],
+  "kin_ref": 7.8,
+  "n_per_cell": 30
+ },
+ "mechanism": {
+  "rows": [
+   {
+    "strength": 1.0,
+    "kin": 2.5,
+    "diluted": 2.5
+   },
+   {
+    "strength": 2.0,
+    "kin": 2.5,
+    "diluted": 2.4
+   },
+   {
+    "strength": 4.0,
+    "kin": 7.1,
+    "diluted": 2.4
+   }
+  ],
+  "off": 2.5,
+  "n_per_cell": 100,
+  "paired_focal": {
+   "ordered": {
+    "median": 4.69,
+    "low": 4.65,
+    "high": 4.73,
+    "positive": 100,
+    "n": 100
+   },
+   "shuffled": {
+    "median": 4.58,
+    "low": 4.51,
+    "high": 4.62,
+    "positive": 99,
+    "n": 100
+   }
+  }
+ },
+ "coupling": {
+  "rows": [
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.02,
+    "imast": 0.7,
+    "L": 7.9,
+    "T": 11.0,
+    "B": 5.2,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.02,
+    "imast": 0.9,
+    "L": 7.5,
+    "T": 6.0,
+    "B": 7.9,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.06,
+    "imast": 0.7,
+    "L": 8.0,
+    "T": 12.0,
+    "B": 5.3,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.06,
+    "imast": 0.9,
+    "L": 7.9,
+    "T": 9.0,
+    "B": 8.8,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.12,
+    "imast": 0.7,
+    "L": 8.1,
+    "T": 12.0,
+    "B": 5.3,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "ordered",
+    "fec": 0.12,
+    "imast": 0.9,
+    "L": 8.1,
+    "T": 9.0,
+    "B": 9.1,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.02,
+    "imast": 0.7,
+    "L": 7.3,
+    "T": 6.0,
+    "B": 8.2,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.02,
+    "imast": 0.9,
+    "L": 7.3,
+    "T": 5.0,
+    "B": 8.7,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.06,
+    "imast": 0.7,
+    "L": 7.1,
+    "T": 6.0,
+    "B": 14.2,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.06,
+    "imast": 0.9,
+    "L": 7.2,
+    "T": 5.0,
+    "B": 14.1,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.12,
+    "imast": 0.7,
+    "L": 7.1,
+    "T": 8.0,
+    "B": 20.5,
+    "ext": "0/30"
+   },
+   {
+    "learning_schedule": "shuffled",
+    "fec": 0.12,
+    "imast": 0.9,
+    "L": 6.8,
+    "T": 5.5,
+    "B": 21.6,
+    "ext": "0/30"
+   }
+  ],
+  "n_per_cell": 30
+ },
+ "clamp": {
+  "rows": [
+   {
+    "arm": "None (free run)",
+    "L": 8.3,
+    "T": 12.0,
+    "B": 5.5,
+    "n": "100/100"
+   },
+   {
+    "arm": "Maturity held short",
+    "L": 3.0,
+    "T": 4.0,
+    "B": 4.5,
+    "n": "100/100"
+   },
+   {
+    "arm": "Maturity held long",
+    "L": 15.0,
+    "T": 13.0,
+    "B": 7.5,
+    "n": "100/100"
+   },
+   {
+    "arm": "Brain held small",
+    "L": 7.3,
+    "T": 5.0,
+    "B": 2.0,
+    "n": "100/100"
+   },
+   {
+    "arm": "Brain held large",
+    "L": 8.4,
+    "T": 13.0,
+    "B": 25.0,
+    "n": "100/100"
+   }
+  ],
+  "n_seeds": 100,
+  "paired_checks": {
+   "free_minus_short_T": {
+    "median": 8.0,
+    "low": 8.0,
+    "high": 8.0,
+    "positive": 100,
+    "n": 100
+   },
+   "smallB_minus_shortL_L": {
+    "median": 4.29,
+    "low": 4.25,
+    "high": 4.33,
+    "positive": 100,
+    "n": 100
+   }
+  }
+ },
+ "factorial": {
+  "rows": [
+   {
+    "routing": "kin",
+    "channel": "fecundity",
+    "L": 7.11
+   },
+   {
+    "routing": "kin",
+    "channel": "survival",
+    "L": 2.49
+   },
+   {
+    "routing": "pooled",
+    "channel": "fecundity",
+    "L": 2.48
+   },
+   {
+    "routing": "pooled",
+    "channel": "survival",
+    "L": 2.5
+   }
+  ],
+  "routing_effect": 4.63,
+  "paired_routing_effect": {
+   "median": 4.63,
+   "low": 4.59,
+   "high": 4.66,
+   "positive": 100,
+   "n": 100
+  },
+  "cost_gradient": [
+   {
+    "cost": 0.0,
+    "L": 7.63
+   },
+   {
+    "cost": 0.02,
+    "L": 7.11
+   },
+   {
+    "cost": 0.05,
+    "L": 6.8
+   },
+   {
+    "cost": 0.1,
+    "L": 5.9
+   },
+   {
+    "cost": 0.2,
+    "L": 2.53
+   }
+  ],
+  "routing_sweep": [
+   {
+    "benefit": 0.0,
+    "routing": "kin",
+    "L": 2.47
+   },
+   {
+    "benefit": 2.0,
+    "routing": "kin",
+    "L": 2.5
+   },
+   {
+    "benefit": 2.0,
+    "routing": "pooled",
+    "L": 2.49
+   },
+   {
+    "benefit": 4.0,
+    "routing": "kin",
+    "L": 6.99
+   },
+   {
+    "benefit": 4.0,
+    "routing": "pooled",
+    "L": 2.48
+   },
+   {
+    "benefit": 6.0,
+    "routing": "kin",
+    "L": 7.11
+   },
+   {
+    "benefit": 6.0,
+    "routing": "pooled",
+    "L": 2.48
+   }
+  ],
+  "dose": [
+   {
+    "routing": "kin",
+    "production": 450.96,
+    "maternal_help": 0.2176,
+    "expected_birth_gain": 0.1115,
+    "birth_rate": 0.204
+   },
+   {
+    "routing": "pooled",
+    "production": 5.04,
+    "maternal_help": 0.0022,
+    "expected_birth_gain": 0.0014,
+    "birth_rate": 0.1041
+   }
+  ],
+  "n_seeds": 100
+ },
+ "map_saturating": {
+  "costs": [
+   "0.0",
+   "0.02",
+   "0.05",
+   "0.1"
+  ],
+  "grid": [
+   {
+    "benefit": 2.0,
+    "vals": [
+     2.5,
+     2.5,
+     2.5,
+     2.5
+    ]
+   },
+   {
+    "benefit": 3.0,
+    "vals": [
+     2.5,
+     2.5,
+     2.5,
+     2.5
+    ]
+   },
+   {
+    "benefit": 4.0,
+    "vals": [
+     2.5,
+     2.6,
+     2.5,
+     2.5
+    ]
+   },
+   {
+    "benefit": 6.0,
+    "vals": [
+     6.4,
+     5.8,
+     2.6,
+     2.5
+    ]
+   }
+  ],
+  "n_per_cell": 30
+ },
+ "map_compounding": {
+  "costs": [
+   "0.0",
+   "0.02",
+   "0.05",
+   "0.1"
+  ],
+  "grid": [
+   {
+    "benefit": 2.0,
+    "vals": [
+     2.5,
+     2.5,
+     2.5,
+     2.5
+    ]
+   },
+   {
+    "benefit": 3.0,
+    "vals": [
+     2.6,
+     2.5,
+     2.5,
+     2.5
+    ]
+   },
+   {
+    "benefit": 4.0,
+    "vals": [
+     7.7,
+     7.0,
+     2.6,
+     2.5
+    ]
+   },
+   {
+    "benefit": 6.0,
+    "vals": [
+     7.7,
+     7.2,
+     6.8,
+     5.9
+    ]
+   }
+  ],
+  "n_per_cell": 30
+ },
+ "robustness": {
+  "inheritance": [
+   {
+    "value": 1.0,
+    "L": 8.1,
+    "T": 12.0,
+    "B": 5.5,
+    "n": 30
+   },
+   {
+    "value": 0.75,
+    "L": 6.1,
+    "T": 8.0,
+    "B": 5.0,
+    "n": 30
+   },
+   {
+    "value": 0.5,
+    "L": 4.6,
+    "T": 6.0,
+    "B": 5.0,
+    "n": 30
+   },
+   {
+    "value": 0.25,
+    "L": 3.4,
+    "T": 6.0,
+    "B": 5.0,
+    "n": 30
+   }
+  ],
+  "helper_cap": [
+   {
+    "value": -1.0,
+    "L": 8.1,
+    "T": 12.0,
+    "B": 5.5,
+    "n": 30
+   },
+   {
+    "value": 2.0,
+    "L": 5.1,
+    "T": 9.0,
+    "B": 4.8,
+    "n": 30
+   },
+   {
+    "value": 4.0,
+    "L": 7.1,
+    "T": 11.0,
+    "B": 5.2,
+    "n": 30
+   },
+   {
+    "value": 6.0,
+    "L": 8.0,
+    "T": 12.0,
+    "B": 5.4,
+    "n": 30
+   }
+  ],
+  "n_seeds": 30
+ },
+ "decoupled_inheritance": {
+  "rows": [
+   {
+    "learning_schedule": "ordered",
+    "mode": "all maternal-only",
+    "weights": "1.0/1.0/1.0",
+    "L": 8.0,
+    "T": 12.0,
+    "B": 5.4,
+    "n": 100
+   },
+   {
+    "learning_schedule": "ordered",
+    "mode": "all mixed",
+    "weights": "0.5/0.5/0.5",
+    "L": 4.5,
+    "T": 6.0,
+    "B": 5.0,
+    "n": 100
+   },
+   {
+    "learning_schedule": "ordered",
+    "mode": "L maternal-only",
+    "weights": "0.5/1.0/0.5",
+    "L": 8.1,
+    "T": 11.0,
+    "B": 5.0,
+    "n": 100
+   },
+   {
+    "learning_schedule": "ordered",
+    "mode": "B maternal-only",
+    "weights": "1.0/0.5/0.5",
+    "L": 4.6,
+    "T": 6.0,
+    "B": 4.7,
+    "n": 100
+   },
+   {
+    "learning_schedule": "shuffled",
+    "mode": "all maternal-only",
+    "weights": "1.0/1.0/1.0",
+    "L": 7.0,
+    "T": 8.0,
+    "B": 20.5,
+    "n": 100
+   },
+   {
+    "learning_schedule": "shuffled",
+    "mode": "all mixed",
+    "weights": "0.5/0.5/0.5",
+    "L": 4.2,
+    "T": 5.0,
+    "B": 5.0,
+    "n": 100
+   },
+   {
+    "learning_schedule": "shuffled",
+    "mode": "L maternal-only",
+    "weights": "0.5/1.0/0.5",
+    "L": 7.3,
+    "T": 6.0,
+    "B": 5.1,
+    "n": 100
+   },
+   {
+    "learning_schedule": "shuffled",
+    "mode": "B maternal-only",
+    "weights": "1.0/0.5/0.5",
+    "L": 4.5,
+    "T": 5.0,
+    "B": 11.4,
+    "n": 100
+   }
+  ],
+  "n_seeds": 100
+ },
+ "convergence": {
+  "rows": [
+   {
+    "learning_schedule": "ordered",
+    "horizon": 4000,
+    "off_L": 2.39,
+    "pooled_L": 2.38,
+    "own_L": 7.11,
+    "effect": {
+     "median": 4.75,
+     "low": 4.65,
+     "high": 4.82,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 5.23,
+    "own_T": 6.0,
+    "own_maternal_age": 20.93,
+    "own_generation_equivalents": 191.1,
+    "off_generation_equivalents": 318.2
+   },
+   {
+    "learning_schedule": "ordered",
+    "horizon": 8000,
+    "off_L": 2.47,
+    "pooled_L": 2.46,
+    "own_L": 7.12,
+    "effect": {
+     "median": 4.65,
+     "low": 4.57,
+     "high": 4.71,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 5.79,
+    "own_T": 6.0,
+    "own_maternal_age": 21.36,
+    "own_generation_equivalents": 374.6,
+    "off_generation_equivalents": 627.2
+   },
+   {
+    "learning_schedule": "ordered",
+    "horizon": 12000,
+    "off_L": 2.4,
+    "pooled_L": 2.38,
+    "own_L": 7.56,
+    "effect": {
+     "median": 5.15,
+     "low": 5.02,
+     "high": 5.31,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 5.62,
+    "own_T": 8.0,
+    "own_maternal_age": 21.61,
+    "own_generation_equivalents": 555.3,
+    "off_generation_equivalents": 921.5
+   },
+   {
+    "learning_schedule": "shuffled",
+    "horizon": 4000,
+    "off_L": 2.63,
+    "pooled_L": 2.61,
+    "own_L": 7.02,
+    "effect": {
+     "median": 4.46,
+     "low": 4.34,
+     "high": 4.51,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 5.33,
+    "own_T": 5.0,
+    "own_maternal_age": 20.65,
+    "own_generation_equivalents": 193.7,
+    "off_generation_equivalents": 295.1
+   },
+   {
+    "learning_schedule": "shuffled",
+    "horizon": 8000,
+    "off_L": 2.47,
+    "pooled_L": 2.48,
+    "own_L": 7.06,
+    "effect": {
+     "median": 4.57,
+     "low": 4.49,
+     "high": 4.66,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 6.29,
+    "own_T": 5.0,
+    "own_maternal_age": 21.09,
+    "own_generation_equivalents": 379.3,
+    "off_generation_equivalents": 587.8
+   },
+   {
+    "learning_schedule": "shuffled",
+    "horizon": 12000,
+    "off_L": 2.37,
+    "pooled_L": 2.37,
+    "own_L": 7.01,
+    "effect": {
+     "median": 4.64,
+     "low": 4.59,
+     "high": 4.69,
+     "positive": 50,
+     "n": 50
+    },
+    "own_B": 7.6,
+    "own_T": 5.0,
+    "own_maternal_age": 21.21,
+    "own_generation_equivalents": 565.7,
+    "off_generation_equivalents": 882.3
+   }
+  ],
+  "n_seeds": 50
+ }
+}
